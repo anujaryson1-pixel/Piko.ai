@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pricing Plans — PIKO AI</title>
+  <meta name="description" content="Flexible, transparent pricing for PIKO AI. Choose between PIKO Free, PIKO Go, PIKO Pro, and PIKO Max.">
+  <script>(function(){try{var t=localStorage.getItem('piko_theme');if(t==='dark'||(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark')}else{document.documentElement.setAttribute('data-theme','light')}}catch(e){}})();</script>
+  <link rel="stylesheet" href="/pricing.css">
+  <link rel="icon" type="image/png" href="/logo.png">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <nav class="pricing-nav">
+    <a class="brand" href="/">
+      <img class="mark" src="/logo.png" alt="PIKO AI Logo">
+      PIKO <small>AI</small>
+    </a>
+    <div class="nav-links">
+      <a href="#plans">Plans</a>
+      <a href="#comparison">Compare</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-actions">
+      <button id="themeToggleBtn" class="theme-slide-toggle" type="button" role="switch" aria-checked="false" aria-label="Toggle day and dark mode" title="Switch theme">
+        <span class="theme-toggle-track">
+          <span class="theme-icon-slot theme-sun-slot" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          </span>
+          <span class="theme-icon-slot theme-moon-slot" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </span>
+          <span class="theme-slider-thumb">
+            <span class="thumb-icon-sun">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            </span>
+            <span class="thumb-icon-moon">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </span>
+          </span>
+        </span>
+        <span class="theme-mode-text" id="themeModeText">Day</span>
+      </button>
+      <a href="/workspace" class="nav-workspace-btn" id="navWorkspaceBtn">← Back to Workspace</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="pricing-hero">
+    <div class="eyebrow">TRANSPARENT &amp; FLEXIBLE PLANS</div>
+    <h1>Turn curiosity into brilliance.<br>Pick the power of <span>PIKO.</span></h1>
+    <p>From everyday thinking to frontier deep-reasoning AI. Choose the tier that matches your ambition.</p>
+
+    <!-- Billing Switcher Toggle -->
+    <div class="billing-switcher" role="radiogroup" aria-label="Billing cycle">
+      <button type="button" class="billing-btn active" id="monthlyBtn" aria-checked="true" role="radio">Monthly billing</button>
+      <button type="button" class="billing-btn" id="annualBtn" aria-checked="false" role="radio">
+        Annual billing
+        <span class="save-badge">Save 20%</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Plans Grid (4 Categories) -->
+  <main id="plans" class="plans-container">
+    <div class="plans-grid">
+
+      <!-- 1. PIKO Free -->
+      <article class="plan-card" id="card-free">
+        <div class="card-header">
+          <span class="plan-badge starter">STARTER</span>
+          <h2 class="plan-title">PIKO Free</h2>
+          <p class="plan-desc">For personal exploration and experiencing an AI-assisted workspace.</p>
+        </div>
+        <div class="card-price-wrap">
+          <div class="price-display">
+            <span class="currency">₹</span>
+            <span class="price-num">0</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <span class="billing-note">Free forever • No card required</span>
+        </div>
+        <button class="plan-cta secondary" data-plan="free" id="btn-free">Current Plan</button>
+        <div class="plan-features-list">
+          <div class="feature-item">
+            <div class="feature-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="15" x2="23" y2="15"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="15" x2="4" y2="15"></line></svg></div>
+            <div class="feature-body">
+              <strong>Core models.</strong>
+              <small>In chat and Knowledge Base queries</small>
+              <div class="chip-strip">
+                <span class="mini-icon">✳</span>
+                <span class="mini-icon">Z</span>
+                <span class="mini-icon text-tag">NVIDIA</span>
+                <span class="mini-icon">❖</span>
+                <span class="mini-icon">𖦹</span>
+                <span class="chip-more">and more</span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></div>
+            <div class="feature-body">
+              <strong>Limited web search.</strong>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></div>
+            <div class="feature-body">
+              <strong>Image generation.</strong>
+              <div class="chip-strip">
+                <span class="mini-icon">𖦹</span>
+                <span class="mini-icon">❖</span>
+                <span class="mini-icon">⬡</span>
+                <span class="chip-more">and more</span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg></div>
+            <div class="feature-body">
+              <strong>Limit file analysis.</strong>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></div>
+            <div class="feature-body">
+              <strong>Knowledge Base</strong>
+              <small>512 MB storage</small>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. PIKO Go -->
+      <article class="plan-card" id="card-go">
+        <div class="card-header">
+          <span class="plan-badge go">CASUAL EXPLORER</span>
+          <h2 class="plan-title">PIKO Go</h2>
+          <p class="plan-desc">For steady daily inspiration, project planning, and structured thinking.</p>
+        </div>
+        <div class="card-price-wrap">
+          <div class="price-display">
+            <span class="currency">₹</span>
+            <span class="price-num" data-monthly="179" data-annual="149">179</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <span class="billing-note" data-monthly="Billed monthly" data-annual="Billed ₹1,788 annually (₹149/mo)">Billed monthly</span>
+        </div>
+        <button class="plan-cta primary" data-plan="go" id="btn-go">Upgrade to Go</button>
+        <div class="plan-features-list">
+          <div class="feature-item">
+            <div class="feature-ico green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="15" x2="23" y2="15"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="15" x2="4" y2="15"></line></svg></div>
+            <div class="feature-body">
+              <strong>All top open-source AI models.</strong>
+              <div class="badge-chips">
+                <span class="badge-chip"><span class="chip-glyph z-logo">Z</span> GLM 5.3</span>
+              </div>
+              <div class="chip-strip" style="margin-top:6px">
+                <span class="mini-icon">𖦹</span>
+                <span class="mini-icon">🦙</span>
+                <span class="mini-icon">Z</span>
+                <span class="mini-icon">⬡</span>
+                <span class="chip-more">and more</span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18.178 8c5.096 0 5.096 8 0 8-2.673 0-4.355-3.356-6.178-8-1.823 4.644-3.505 8-6.178 8-5.096 0-5.096-8 0-8 2.673 0 4.355 3.356 6.178 8 1.823-4.644 3.505-8 6.178-8z"></path></svg></div>
+            <div class="feature-body">
+              <strong>5–8× more usage</strong>
+              <small>vs. similar models like Claude Fable 5.1, Gemini 3.8 Flash, GLM 5.3, and GPT 5.6 Sol.</small>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></div>
+            <div class="feature-body">
+              <strong>Image generation.</strong>
+              <div class="chip-strip">
+                <span class="mini-icon">𖦹</span>
+                <span class="mini-icon">❖</span>
+                <span class="mini-icon">⬡</span>
+                <span class="chip-more">and more</span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></div>
+            <div class="feature-body">
+              <strong>Personal ever-growing Knowledge Base.</strong>
+              <small>1 GB storage</small>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg></div>
+            <div class="feature-body">
+              <strong>File and image analysis.</strong>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. PIKO Pro (Most Popular) -->
+      <article class="plan-card popular" id="card-pro">
+        <div class="popular-ribbon">
+          <span>★ MOST POPULAR</span>
+        </div>
+        <div class="card-header">
+          <span class="plan-badge pro">BEST VALUE</span>
+          <h2 class="plan-title">PIKO Pro</h2>
+          <p class="plan-desc">For creators, thinkers, and builders seeking frontier reasoning intelligence.</p>
+        </div>
+        <div class="card-price-wrap">
+          <div class="price-display">
+            <span class="currency">₹</span>
+            <span class="price-num" data-monthly="899" data-annual="719">899</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <span class="billing-note" data-monthly="Billed monthly" data-annual="Billed ₹8,628 annually (₹719/mo)">Billed monthly</span>
+        </div>
+        <button class="plan-cta highlight" data-plan="pro" id="btn-pro">Upgrade to Pro ↗</button>
+        <div class="plan-features-list">
+          <div class="feature-item">
+            <div class="feature-ico blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="15" x2="23" y2="15"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="15" x2="4" y2="15"></line></svg></div>
+            <div class="feature-body">
+              <strong>Advanced reasoning models.</strong>
+              <small>In chat and Knowledge Base queries</small>
+              <div class="badge-chips">
+                <span class="badge-chip">✳ Claude Opus 5</span>
+                <span class="badge-chip">𖦹 GPT 5.6 Sol</span>
+                <span class="badge-chip">🌙 Kimi K3</span>
+                <span class="badge-chip"><span class="chip-glyph z-logo">Z</span> GLM 5.3</span>
+                <span class="badge-chip">𖦹 GPT 5.6 Terra</span>
+                <span class="badge-chip">✦ Gemini 3.8 Flash</span>
+              </div>
+              <div class="chip-strip" style="margin-top:6px">
+                <span class="mini-icon">✳</span>
+                <span class="mini-icon">𝕏</span>
+                <span class="mini-icon">🐋</span>
+                <span class="mini-icon">❖</span>
+                <span class="mini-icon">🦙</span>
+                <span class="mini-icon">𖦹</span>
+                <span class="mini-icon">Z</span>
+                <span class="mini-icon text-tag">NVIDIA</span>
+                <span class="chip-more">and more</span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg></div>
+            <div class="feature-body">
+              <strong>Higher query and upload limits.</strong>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></div>
+            <div class="feature-body">
+              <strong>Image generation.</strong>
+              <div class="chip-strip">
+                <span class="mini-icon">𖦹</span>
+                <span class="mini-icon">❖</span>
+                <span class="mini-icon">⬡</span>
+                <span class="chip-more">and more</span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></div>
+            <div class="feature-body">
+              <strong>Higher web search limits.</strong>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg></div>
+            <div class="feature-body">
+              <strong>Higher File analysis.</strong>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></div>
+            <div class="feature-body">
+              <strong>Knowledge Base</strong>
+              <small>1 GB storage</small>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. PIKO Max -->
+      <article class="plan-card" id="card-max">
+        <div class="card-header">
+          <span class="plan-badge max">ULTIMATE POWER</span>
+          <h2 class="plan-title">PIKO Max</h2>
+          <p class="plan-desc">Maximum context, high limits, and dedicated power for intense workloads.</p>
+        </div>
+        <div class="card-price-wrap">
+          <div class="price-display">
+            <span class="currency">₹</span>
+            <span class="price-num" data-monthly="2,599" data-annual="2,079">2,599</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <span class="billing-note" data-monthly="Billed monthly" data-annual="Billed ₹24,948 annually (₹2,079/mo)">Billed monthly</span>
+        </div>
+        <button class="plan-cta primary" data-plan="max" id="btn-max">Get PIKO Max</button>
+        <div class="plan-features-list">
+          <div class="features-subheading">Everything in Pro</div>
+          <div class="feature-item">
+            <div class="feature-ico gold"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18.178 8c5.096 0 5.096 8 0 8-2.673 0-4.355-3.356-6.178-8-1.823 4.644-3.505 8-6.178 8-5.096 0-5.096-8 0-8 2.673 0 4.355 3.356 6.178 8 1.823-4.644 3.505-8 6.178-8z"></path></svg></div>
+            <div class="feature-body">
+              <strong>3x more usage than Pro.</strong>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico gold"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="15" x2="23" y2="15"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="15" x2="4" y2="15"></line></svg></div>
+            <div class="feature-body">
+              <strong>Advanced reasoning models.</strong>
+              <small>In chat and Knowledge Base queries</small>
+              <div class="badge-chips">
+                <span class="badge-chip">✳ Claude Fable 5.1</span>
+                <span class="badge-chip">𖦹 GPT 6 Astra</span>
+                <span class="badge-chip">✳ Claude Opus 5</span>
+                <span class="badge-chip">𖦹 GPT 5.6 Sol</span>
+                <span class="badge-chip">🌙 Kimi K3</span>
+                <span class="badge-chip"><span class="chip-glyph z-logo">Z</span> GLM 5.3</span>
+                <span class="badge-chip">𖦹 GPT 5.6 Terra</span>
+                <span class="badge-chip">✦ Gemini 3.8 Flash</span>
+              </div>
+              <div class="chip-strip" style="margin-top:6px">
+                <span class="mini-icon">✳</span>
+                <span class="mini-icon">𝕏</span>
+                <span class="mini-icon">🐋</span>
+                <span class="mini-icon">❖</span>
+                <span class="mini-icon">🦙</span>
+                <span class="mini-icon">𖦹</span>
+                <span class="mini-icon">Z</span>
+                <span class="mini-icon text-tag">NVIDIA</span>
+                <span class="chip-more">and more</span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico gold"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></div>
+            <div class="feature-body">
+              <strong>Image generation.</strong>
+              <div class="chip-strip">
+                <span class="mini-icon">𖦹</span>
+                <span class="mini-icon">❖</span>
+                <span class="mini-icon">⬡</span>
+                <span class="chip-more">and more</span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-ico gold"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></div>
+            <div class="feature-body">
+              <strong>Knowledge Base</strong>
+              <small>5 GB storage</small>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Feature Comparison Table -->
+  <section id="comparison" class="comparison-section">
+    <div class="section-title">
+      <span class="eyebrow">FEATURE BREAKDOWN</span>
+      <h2>Compare all PIKO plans</h2>
+      <p>Everything you need to find the perfect balance of intelligence and storage.</p>
+    </div>
+
+    <div class="table-responsive">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th class="feature-col">Feature</th>
+            <th>PIKO Free</th>
+            <th>PIKO Go</th>
+            <th class="col-highlight">PIKO Pro</th>
+            <th>PIKO Max</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="feature-name">Monthly Price</td>
+            <td>₹0</td>
+            <td>₹179 / mo</td>
+            <td class="col-highlight"><strong>₹899 / mo</strong></td>
+            <td><strong>₹2,599 / mo</strong></td>
+          </tr>
+          <tr>
+            <td class="feature-name">AI Models Available</td>
+            <td>Core Models (Claude, GLM, NVIDIA, Gemini, GPT)</td>
+            <td>All Top Open-Source Models (GLM 5.3, Llama)</td>
+            <td class="col-highlight"><strong>Advanced Reasoning (Opus 5, GPT 5.6 Sol, Kimi K3, Terra)</strong></td>
+            <td><strong>All Frontier Models (Claude Fable 5.1, GPT 6 Astra, Opus 5)</strong></td>
+          </tr>
+          <tr>
+            <td class="feature-name">Usage &amp; Rate Limits</td>
+            <td>Standard usage</td>
+            <td>5–8× more usage vs similar models</td>
+            <td class="col-highlight"><strong>Higher query and upload limits</strong></td>
+            <td><strong>3x more usage than Pro</strong></td>
+          </tr>
+          <tr>
+            <td class="feature-name">Image Generation</td>
+            <td>Included</td>
+            <td>Included</td>
+            <td class="col-highlight"><strong>Advanced Image Generation</strong></td>
+            <td><strong>Highest Quality Image Generation</strong></td>
+          </tr>
+          <tr>
+            <td class="feature-name">Web Search</td>
+            <td>Limited web search</td>
+            <td>Standard web search</td>
+            <td class="col-highlight"><strong>Higher web search limits</strong></td>
+            <td><strong>Maximum web search limits</strong></td>
+          </tr>
+          <tr>
+            <td class="feature-name">File &amp; Document Analysis</td>
+            <td>Limit file analysis</td>
+            <td>File and image analysis</td>
+            <td class="col-highlight"><strong>Higher file analysis</strong></td>
+            <td><strong>Higher file analysis</strong></td>
+          </tr>
+          <tr>
+            <td class="feature-name">Knowledge Base Storage</td>
+            <td>512 MB storage</td>
+            <td>1 GB storage</td>
+            <td class="col-highlight"><strong>1 GB storage</strong></td>
+            <td><strong>5 GB storage</strong></td>
+          </tr>
+          <tr>
+            <td class="feature-name">Idea Mapping &amp; Canvas</td>
+            <td>Basic</td>
+            <td>Full Canvas</td>
+            <td class="col-highlight"><strong>Full Canvas + AI Nodes</strong></td>
+            <td><strong>Full Canvas + Multi-Branch Export</strong></td>
+          </tr>
+          <tr>
+            <td class="feature-name">Customer Support</td>
+            <td>Community</td>
+            <td>Standard Email</td>
+            <td class="col-highlight"><strong>Priority Support</strong></td>
+            <td><strong>VIP 24/7 Dedicated Support</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="faq-section">
+    <div class="section-title">
+      <span class="eyebrow">COMMON QUESTIONS</span>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+
+    <div class="faq-grid">
+      <details class="faq-item">
+        <summary>Can I upgrade, downgrade, or cancel at any time?</summary>
+        <p>Yes, absolutely. You can change your plan or cancel your subscription whenever you want from your Account Settings. If you downgrade, your current tier will remain active until the end of the billing period.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How does Google Login connect to my subscription?</summary>
+        <p>Your subscription is securely linked to your authenticated Google account. Whenever you log in with Google, your workspace automatically inherits your subscription tier and allowances.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What happens if I reach my daily message allowance?</summary>
+        <p>On PIKO Free, your daily allowance resets every 24 hours at midnight UTC. If you need more messages right away, upgrading to Go, Pro, or Max instantly unlocks higher caps.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Are my documents and notes private?</summary>
+        <p>Yes. All conversations, knowledge base documents, and notes are private to your Google account and encrypted at rest in dedicated Cloudflare D1 and R2 storage.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Upgrade Modal -->
+  <dialog id="upgradeModal" class="upgrade-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalPlanTitle">Upgrade to PIKO Pro</h3>
+        <button type="button" class="close-modal-btn" id="closeModalBtn" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="selected-plan-summary">
+          <div class="summary-line">
+            <span class="summary-label">Selected Tier:</span>
+            <strong id="modalPlanName">PIKO Pro</strong>
+          </div>
+          <div class="summary-line">
+            <span class="summary-label">Price:</span>
+            <strong id="modalPlanPrice">$24 / month</strong>
+          </div>
+          <div class="summary-line">
+            <span class="summary-label">Account:</span>
+            <span id="modalUserEmail">user@gmail.com</span>
+          </div>
+        </div>
+        <p class="modal-instruction">Subscriptions will be linked directly to your authenticated workspace.</p>
+        <div class="modal-actions">
+          <button type="button" class="secondary" id="cancelModalBtn">Cancel</button>
+          <button type="button" class="primary highlight-btn" id="confirmUpgradeBtn">Proceed to Activation →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Footer -->
+  <footer class="pricing-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img class="mark" src="/logo.png" alt="PIKO AI Logo">
+        <span>PIKO AI — Your private space to think.</span>
+      </div>
+      <div class="footer-links">
+        <a href="/workspace">Open Workspace</a>
+        <a href="/login">Log in</a>
+        <a href="/signup">Sign up with Google</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/pricing.js"></script>
+</body>
+</html>

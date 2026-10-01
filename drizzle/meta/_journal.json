@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1789471161557,
+      "tag": "0000_round_hellcat",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1789488306741,
+      "tag": "0001_giant_goblin_queen",
+      "breakpoints": true
+    }
+  ]
+}
